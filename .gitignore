@@ -1,0 +1,15 @@
+ # Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfvars
+
+# IDE
+.vscode/
+
+# Logs
+*.log
+
+# Environment
+.env
